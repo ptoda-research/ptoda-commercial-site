@@ -16,6 +16,17 @@ npm test
 
 The intended custom domain is `exposure.ptoda.com`. No DNS record, Worker deployment or production secret is included in this scaffold.
 
+### Controlled preview deployment
+
+From a machine with Cloudflare access and Wrangler installed:
+
+```sh
+wrangler login
+wrangler deploy --name ptoda-personal-exposure-preview
+```
+
+The deploy command must be run from this directory and should be inspected at its generated `workers.dev` URL before any custom-domain binding. Do not bind `exposure.ptoda.com` until the preview is accepted.
+
 ## Next controlled stages
 
 1. Review the product language and safety boundaries.
