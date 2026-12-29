@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="PTODA Personal Exposure Intelligence helps people understand and reduce unwanted online exposure." />
+    <title>Personal Exposure Intelligence | PTODA</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="PTODA home"><span>PTODA</span><small>Personal Exposure Intelligence</small></a>
+      <span class="status-pill">Discovery build</span>
+    </header>
+
+    <main>
+      <section class="hero shell">
+        <div class="hero-copy">
+          <p class="eyebrow">Understand what the internet reveals about you</p>
+          <h1>Reduce unwanted exposure without promising invisibility.</h1>
+          <p class="lede">PTODA Personal Exposure Intelligence will map public identity signals, breach indicators, impersonation risk and practical remediation options.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#self-check">Start the guided self-check</a>
+            <a class="text-link" href="#boundaries">Read the safety boundaries</a>
+          </div>
+        </div>
+        <div class="signal-card" aria-label="Assessment principles">
+          <div class="signal-card-top"><span class="signal-dot"></span><span>Private by design</span></div>
+          <strong>No passwords. No recovery codes. No identity-document numbers.</strong>
+          <p>This discovery build is a customer-led checklist. It does not connect to accounts, devices or networks.</p>
+        </div>
+      </section>
+
+      <section class="shell feature-grid" aria-label="Product areas">
+        <article class="feature-card"><span class="feature-number">01</span><h2>Discover</h2><p>Search, identity linkage, old profiles, images, domains and public records.</p></article>
+        <article class="feature-card"><span class="feature-number">02</span><h2>Assess</h2><p>Separate confirmed evidence, possible exposure, confidence and real-world risk.</p></article>
+        <article class="feature-card"><span class="feature-number">03</span><h2>Respond</h2><p>Turn findings into removal, account-hardening, monitoring or specialist-support actions.</p></article>
+      </section>
+
+      <section class="shell self-check" id="self-check">
+        <div class="section-heading">
+          <p class="eyebrow">Customer-led baseline</p>
+          <h2>Guided self-check</h2>
+          <p>Choose the areas you want to review. Nothing is sent to PTODA in this discovery build.</p>
+        </div>
+        <div class="check-layout">
+          <form id="check-form" class="check-form">
+            <label class="check-row"><input type="checkbox" name="area" value="search" /><span><strong>Public search exposure</strong><small>Name variants, usernames, profiles and images.</small></span></label>
+            <label class="check-row"><input type="checkbox" name="area" value="breach" /><span><strong>Known breach exposure</strong><small>Email-based checks through a reputable provider.</small></span></label>
+            <label class="check-row"><input type="checkbox" name="area" value="accounts" /><span><strong>Account access</strong><small>Sessions, recovery methods, MFA and linked apps.</small></span></label>
+            <label class="check-row"><input type="checkbox" name="area" value="identity" /><span><strong>Identity linkage</strong><small>Whether separate online signals can be connected.</small></span></label>
+            <label class="check-row"><input type="checkbox" name="area" value="impersonation" /><span><strong>Impersonation and deepfake risk</strong><small>Fake profiles, cloned identity signals and synthetic media.</small></span></label>
+            <label class="check-row"><input type="checkbox" name="area" value="safety" /><span><strong>Physical-safety exposure</strong><small>Addresses, geotags, routines and location clues.</small></span></label>
+            <button class="button primary" type="submit">Generate my action plan</button>
+          </form>
+          <aside class="plan-panel" id="plan-panel" aria-live="polite">
+            <p class="eyebrow">Your next step</p>
+            <h3>Select one or more areas</h3>
+            <p>The plan will explain what to check, what the result means and which action comes next.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="shell boundaries" id="boundaries">
+        <div>
+          <p class="eyebrow">Safety boundaries</p>
+          <h2>Assessment, not surveillance.</h2>
+        </div>
+        <ul>
+          <li>We do not browse illicit markets or reproduce stolen material.</li>
+          <li>We do not promise complete disappearance or definitive deepfake attribution.</li>
+          <li>Urgent stalking, identity-theft or harassment situations need specialist support.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer shell"><span>PTODA Personal Exposure Intelligence</span><span>exposure.ptoda.com · Discovery build</span></footer>
+    <script src="/app.js" defer></script>
+  </body>
+</html>
